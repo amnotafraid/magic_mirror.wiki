@@ -1,5 +1,5 @@
 This is a picture of our test bed Magic Mirror application:
-![mirror](https://user-images.githubusercontent.com/1727761/30287722-ca1e7b62-96eb-11e7-8446-d18c39449098.jpg)
+![mirror](https://user-images.githubusercontent.com/1727761/30287785-f39bedee-96eb-11e7-859b-17dc84af56c4.jpg)
 
 The user interface which shows in the mirror has four different components:
 * **sync** to connect the mirror application with a phone
